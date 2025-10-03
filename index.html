@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Checkbox Buttons</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Anime.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+<div class="wrap">
+  <h1>Animated Checkbox buttons</h1>
+  <p>Four styles: SVG stroke-draw, slider toggle, morph pop, and a JS burst.</p>
+
+  <div class="grid">
+    <!-- SVG stroke draw -->
+    <div class="card">
+      <div class="label">
+        <label class="chk-svg">
+          <input id="svg1" type="checkbox" />
+          <span class="svg-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="4" class="box-stroke"></rect>
+              <path class="check" d="M6.5 12.3 L10.2 15.8 L17.5 8.5" />
+            </svg>
+          </span>
+        </label>
+        <div>
+          <strong>Stroke draw</strong>
+          <small class="hint">Checkmark drawn with SVG stroke.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toggle pill -->
+    <div class="card">
+      <div class="label" style="gap:18px">
+        <label class="toggle">
+          <input id="toggle1" type="checkbox" />
+          <span class="knob"></span>
+          <span class="bg"></span>
+        </label>
+        <div>
+          <strong>Toggle pill</strong>
+          <small class="hint">Mobile-style on/off switch.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Morphing full checkmark -->
+    <div class="card">
+      <div class="label">
+        <label class="morph">
+          <input id="morph1" type="checkbox" />
+          <span class="tile">
+            <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.5 L10 17.5 L19 7.5"></path>
+            </svg>
+          </span>
+        </label>
+        <div>
+          <strong>Morph pop</strong>
+          <small class="hint">Full checkmark with pop effect.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS burst -->
+    <div class="card">
+      <div class="label">
+        <label style="display:inline-flex;align-items:center;gap:12px;cursor:pointer;position:relative;overflow:hidden">
+          <input id="jsCheck" type="checkbox" />
+          <svg id="burst" width="26" height="26" viewBox="0 0 24 24" style="overflow:visible">
+            <rect id="jsRect" x="2.5" y="2.5" width="19" height="19" rx="5" fill="transparent" stroke="rgba(255,255,255,0.08)" stroke-width="2"></rect>
+            <path id="jsPath" d="M6.5 12.3 L10.2 15.8 L17.5 8.5" fill="none" stroke="transparent" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+          </svg>
+          <div>
+            <strong>JS burst</strong>
+            <small class="hint">Uses anime.js for extra pop.</small>
+          </div>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <footer>This is a responsive page. (It is mobile friendly)</footer>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
